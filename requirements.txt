@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+httpx
+beautifulsoup4
+pdfplumber
+yfinance
+anthropic
+tavily-python
+sqlalchemy[asyncio]
+aiosqlite
+pydantic-settings
+python-dotenv
+pytest
+pytest-asyncio
