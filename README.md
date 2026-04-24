@@ -114,7 +114,7 @@ dd_agent/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/yourhandle/dd-agent
+git clone https://github.com/ChrisB2024/due-diligence-agent
 cd dd-agent
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
